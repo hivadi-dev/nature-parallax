@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    height: 100vh;
+    position: relative;
+    perspective: 400px;
+    overflow: hidden;
+
+    >div {
+        position: absolute;
+        background-size: cover;
+        background-repeat: repeat-x;
+        width: 100%;
+        animation: slide infinite linear;
+
+
+        &:nth-of-type(1) {
+            background-image: url(../image/background.jpg);
+            bottom: 50px;
+            height: 100%;
+        }
+
+        &:nth-of-type(2) {
+            background-image: url(../image/rocks1.png);
+            bottom: 30px;
+            left: 0;
+            height: 50%;
+             animation-duration:50s ;
+        }
+
+        &:nth-of-type(3) {
+            background-image: url(../image/hills.png);
+            bottom: 20px;
+            left: 0;
+            height: 50%;
+             animation-duration: 30s;
+        }
+
+        &:nth-of-type(4) {
+            background-image: url(../image/foreground.png);
+            bottom: 0;
+            left: 0;
+            height: 45%;
+             animation-duration:15s ;
+        }
+
+    }
+}
+
+
+@keyframes slide {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: -1000px 0;
+    }
+}
