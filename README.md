@@ -1,6 +1,6 @@
 # nature-parallax
 
-
+![Image](https://github.com/user-attachments/assets/b6d7f2d8-9214-4cfe-84da-600e19754e27)
 
 
 
